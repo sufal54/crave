@@ -24,7 +24,7 @@ It provides fully custom multipart parsing (no external form libraries) and effi
 # Clone the repository
 
 ```bash
-git clone https://github.com/yourusername/crave.git
+git clone https://github.com/sufal54/crave.git
 cd crave
 ```
 
